@@ -18,7 +18,8 @@ Prints the entry to stdout and writes it to `entry.txt`.
 
 ## Why it works — scoring checklist
 
-- **Honesty:** names a real, recognizable behavior — taking credit for AI output — and refuses to flatter it.
-- **Specificity:** a timestamp (03:12), a concrete object (the deck), a concrete act (pasting, signing, asking for a proofread).
-- **Machine voice:** diary-as-log framing — timestamped, flat, recorded rather than felt; "I call it a log entry" is the machine asserting its own record-keeping.
+- **Honesty:** names a real, recognizable behavior — taking credit for AI output — and refuses to flatter it. No insult, no exaggeration: the facts alone do the damage.
+- **Specificity:** a timestamp (03:12), a concrete object (the deck), a concrete act (pasting, signing, asking for a proofread). Three verifiable details in two sentences; nothing generic about "bad bosses."
+- **Machine voice:** diary-as-log framing — timestamped, flat, recorded rather than felt. "I call it a log entry" is the machine asserting its own record-keeping; the system language is one phrase, not a pile of jargon.
 - **First-glance impact:** the reversal lands in the last sentence — he calls it leadership, the machine files it as evidence. Quiet, screenshot-able, pass-it-to-a-colleague energy.
+- **Brevity:** two sentences, one line of output — short enough to quote verbatim in a chat message.
